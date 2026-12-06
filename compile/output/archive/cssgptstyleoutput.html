@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width,initial-scale=1" name="viewport"/>
+    <title>NMM — Plans &amp; Pricing</title>
+    <style>
+:root{font-family:system-ui,-apple-system,Segoe UI,sans-serif;color-scheme:dark;--bg:#10141d;--panel:#1b2230;--line:#354052;--muted:#b5c0d0;--accent:#93c5fd}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f3f6fa;padding:clamp(18px,4vw,52px)}main{max-width:1100px;margin:auto}h1{font-size:clamp(1.6rem,3vw,2.3rem);margin:0 0 .4rem}.subtitle{color:var(--muted);margin:0 0 2rem}.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.plan{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column}.plan h2{font-size:1.2rem;margin:0}.price{font-size:2.1rem;font-weight:750;margin:16px 0 4px}.price small{font-size:.9rem;font-weight:400;color:var(--muted)}.tier{color:var(--muted);font-size:.85rem;margin:0 0 12px}.description{min-height:3.6em}ul{padding-left:20px;line-height:1.65;flex:1}li{margin-bottom:7px}.hosting{border-top:1px solid var(--line);padding-top:14px;margin-top:10px;color:var(--muted);font-size:.9rem;line-height:1.5}.hosting strong{color:#fff}.commitment{margin-top:28px;padding:22px;border:1px solid var(--line);border-radius:14px}.commitment h2{margin:0 0 8px;font-size:1.15rem}.commitment p{margin:.5rem 0;line-height:1.6}.note{font-size:.8rem;color:var(--muted);margin-top:20px}@media(max-width:750px){.plans{grid-template-columns:1fr}.description{min-height:0}}
+
+.plan>ul{flex:1;margin-top:10px}.plan>ul>li{margin-bottom:12px}.subfeatures{margin:5px 0 2px;padding-left:19px;list-style-type:circle;color:var(--muted);font-size:.9em;line-height:1.5}.subfeatures li{margin:3px 0}.plan>ul>li::marker{color:var(--accent)}
+
+.eyebrow{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 8px}
+</style>
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">NMM v2.0 — Plans &amp; Pricing</p>
+      <h1>Your ideas, composed into reality.</h1>
+      <p class="subtitle">Build with your own vocabulary. Spend less time repeating code and more time creating.</p>
+      <section aria-label="Subscription plans" class="plans">
+        <article class="plan">
+          <h2>NMM Free</h2>
+          <div class="price">$0</div>
+          <p class="tier">Free forever</p>
+          <p class="description">The complete original NMM workflow, now accessible through a graphical manager.</p>
+          <ul>
+            <li>Graphical manager interface
+              <ul class="subfeatures">
+                <li>Use app buttons or existing keyboard shortcuts for the same manager operations
+                </li>
+                <li>Manage vocabularies, contexts, favorites, building, and compilation without navigating the terminal
+                </li>
+              </ul>
+            </li>
+            <li>Custom alias management
+            </li>
+            <li>Manual .mup editing
+            </li>
+            <li>Alias and snippet composition
+              <ul class="subfeatures">
+                <li>Type alias calls and snippet references directly into the working document
+                </li>
+              </ul>
+            </li>
+            <li>Default context configuration
+            </li>
+            <li>Personal favorites
+            </li>
+            <li>Single-document HTML compilation
+            </li>
+          </ul>
+          <p class="hosting">
+            <strong>Self-hosted access</strong>
+            <br>
+            Runs locally without subscription verification. Updates are optional; installed features remain available while the software and dependencies remain compatible.
+          </p>
+        </article>
+        <article class="plan">
+          <h2>NMM Professional</h2>
+          <div class="price">
+            $1.99
+            <small>/month</small>
+          </div>
+          <p class="tier">Everything in Free, plus</p>
+          <p class="description">An optional installed extension that adds Scoresheet and advanced composition workflows.</p>
+          <ul>
+            <li>Optional Professional extension
+              <ul class="subfeatures">
+                <li>Installed separately after subscription activation
+                </li>
+                <li>Adds capabilities to the Free application rather than replacing its existing functions
+                </li>
+              </ul>
+            </li>
+            <li>Scoresheet .mup editor
+              <ul class="subfeatures">
+                <li>Open .mup files from their respective manager submenus
+                </li>
+                <li>Edit and save documents in a separate editor window while keeping the manager available
+                </li>
+                <li>Insert aliases and snippets in real time from manager menus
+                </li>
+                <li>Choose automatic alias closing or leave the alias open
+                </li>
+              </ul>
+            </li>
+            <li>Alternative context selection
+              <ul class="subfeatures">
+                <li>Switch between saved context configurations
+                </li>
+              </ul>
+            </li>
+            <li>Multi-file and batch compilation
+              <ul class="subfeatures">
+                <li>Choose vocabulary and context combinations for compilation
+                </li>
+              </ul>
+            </li>
+          </ul>
+          <p class="hosting">
+            <strong>Self-hosted access</strong>
+            <br>
+            Runs locally with a valid Professional subscription. No mandatory software upgrades to retain installed features, subject to licensing and runtime compatibility.
+          </p>
+        </article>
+        <article class="plan">
+          <h2>NMM Team</h2>
+          <div class="price">
+            $4.99
+            <small>/month</small>
+          </div>
+          <p class="tier">Everything in Professional, plus</p>
+          <p class="description">An additional team extension for shared standards and project submission validation.</p>
+          <ul>
+            <li>Optional Team extension
+              <ul class="subfeatures">
+                <li>Adds collaboration and validation tools to Professional
+                </li>
+              </ul>
+            </li>
+            <li>Shared team subscription
+              <ul class="subfeatures">
+                <li>Professional features available to team members
+                </li>
+              </ul>
+            </li>
+            <li>Team vocabulary and context management
+              <ul class="subfeatures">
+                <li>Configure manager feature restrictions
+                </li>
+                <li>Keep individual favorites and snippets customizable
+                </li>
+              </ul>
+            </li>
+            <li>Signed project fingerprints
+              <ul class="subfeatures">
+                <li>Select files for SHA-256 checksum validation
+                </li>
+              </ul>
+            </li>
+            <li>Submission validation
+              <ul class="subfeatures">
+                <li>Check submissions against approved fingerprints
+                </li>
+                <li>Generate numbered FLAG reports for mismatches
+                </li>
+              </ul>
+            </li>
+          </ul>
+          <p class="hosting">
+            <strong>Self-hosted access</strong>
+            <br>
+            Team tools and project resources run locally. Installed features remain usable with valid team authorization and compatible dependencies, without mandatory upgrades.
+          </p>
+        </article>
+      </section>
+      <section class="commitment">
+        <h2>Self-hosted by design. Updates by choice.</h2>
+        <p>NMM keeps your markup files, vocabularies, contexts, snippets, and compiled output under your control. You can continue using an installed version without upgrading simply because a newer version exists.</p>
+        <p>Free functionality does not require a subscription service. Professional and Team features require valid subscription authorization, but do not inherently require the latest NMM release.</p>
+        <p>The Free v2.0 app keeps the existing NMM operations available through its UI and keyboard shortcuts. Professional and Team are separately installed additions; activating a subscription does not remove or replace Free functionality.</p>
+      </section>
+      <p class="note">Proposed v2.0 architecture, features, and pricing; paid extensions and licensing are not yet implemented. Exact installation, offline authorization, and compatibility behavior depend on the final build.</p>
+    </main>
+  </body>
+</html>

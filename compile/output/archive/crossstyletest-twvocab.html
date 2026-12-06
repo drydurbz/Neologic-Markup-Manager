@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head><title>NMM — Plans &amp; Pricing</title>
+    <meta charset="UTF-8"> <meta content="width=device-width, initial-scale=1" name="viewport">
+    <style>
+:root{font-family:system-ui,-apple-system,Segoe UI,sans-serif;color-scheme:dark;--bg:#10141d;--panel:#1b2230;--line:#354052;--muted:#b5c0d0;--accent:#93c5fd}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f3f6fa;padding:clamp(18px,4vw,52px)}main{max-width:1100px;margin:auto}h1{font-size:clamp(1.6rem,3vw,2.3rem);margin:0 0 .4rem}.subtitle{color:var(--muted);margin:0 0 2rem}.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.plan{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column}.plan h2{font-size:1.2rem;margin:0}.price{font-size:2.1rem;font-weight:750;margin:16px 0 4px}.price small{font-size:.9rem;font-weight:400;color:var(--muted)}.tier{color:var(--muted);font-size:.85rem;margin:0 0 12px}.description{min-height:3.6em}ul{padding-left:20px;line-height:1.65;flex:1}li{margin-bottom:7px}.hosting{border-top:1px solid var(--line);padding-top:14px;margin-top:10px;color:var(--muted);font-size:.9rem;line-height:1.5}.hosting strong{color:#fff}.commitment{margin-top:28px;padding:22px;border:1px solid var(--line);border-radius:14px}.commitment h2{margin:0 0 8px;font-size:1.15rem}.commitment p{margin:.5rem 0;line-height:1.6}.note{font-size:.8rem;color:var(--muted);margin-top:20px}@media(max-width:750px){.plans{grid-template-columns:1fr}.description{min-height:0}}
+
+.plan>ul{flex:1;margin-top:10px}.plan>ul>li{margin-bottom:12px}.subfeatures{margin:5px 0 2px;padding-left:19px;list-style-type:circle;color:var(--muted);font-size:.9em;line-height:1.5}.subfeatures li{margin:3px 0}.plan>ul>li::marker{color:var(--accent)}
+
+.eyebrow{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 8px}
+
+
+/* Pricing summary component */
+.pricing-widget{max-width:780px;margin:auto;background:#1b2230;border:1px solid #354052;border-radius:16px;padding:22px}.pricing-widget h2{margin:0 0 6px;font-size:1.25rem}.pricing-widget .tagline{color:#b5c0d0;font-size:.88rem;margin:0 0 18px}.pricing-widget .tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.pricing-widget .tier{border:1px solid #354052;border-radius:12px;padding:14px}.pricing-widget .tier h3{font-size:.95rem;margin:0 0 8px}.pricing-widget .price{font-weight:750;font-size:1.45rem}.pricing-widget .price small{font-size:.72rem;font-weight:400;color:#b5c0d0}.pricing-widget .tier p{font-size:.83rem;line-height:1.45;color:#cbd5e1;margin:9px 0 0}.pricing-widget .footer{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:18px}.pricing-widget .footer span{color:#b5c0d0;font-size:.8rem}.pricing-widget .footer a{color:#93c5fd;font-weight:650;text-decoration:underline;text-underline-offset:3px}.pricing-widget .note{font-size:.7rem;color:#b5c0d0;margin:12px 0 0}@media(max-width:580px){.pricing-widget .tiers{grid-template-columns:1fr}}
+
+.pricing-widget .eyebrow{font-size:.7rem;letter-spacing:.09em;text-transform:uppercase;color:#93c5fd;font-weight:700;margin:0 0 7px}
+</style>
+
+<script src="https://cdn.tailwindcss.com"></script>
+  <body class="min-h-screen bg-slate-950 text-slate-100 antialiased">
+    <main class="mx-auto max-w-6xl px-5 py-8 sm:px-8 sm:py-12">
+      <p class="mb-2 text-xs font-bold uppercase tracking-widest text-blue-300">NMM v2.0 — Plans &amp; Pricing</p>
+      <h1 class="mb-2 text-3xl font-bold tracking-tight sm:text-4xl">Your ideas, composed into reality.</h1>
+      <p class="mb-8 text-slate-300">Build with your own vocabulary. Spend less time repeating code and more time creating.</p>
+      <section aria-label="Subscription plans" class="grid grid-cols-1 gap-4 md:grid-cols-3">
+        <article class="flex flex-col rounded-2xl border border-slate-700 bg-slate-800/80 p-6 shadow-lg">
+          <h2 class="text-xl font-semibold">NMM Free</h2>
+          <div class="mt-4 mb-1 text-4xl font-bold tracking-tight">$0</div>
+          <p class="mb-3 text-sm text-slate-300">Free forever</p>
+          <p class="mb-4 text-sm leading-relaxed text-slate-100 md:min-h-[4rem]">The complete original NMM workflow, now accessible through a graphical manager.</p>
+          <ul class="ml-5 flex-1 list-disc space-y-3 text-sm leading-relaxed marker:text-blue-300"><li>Graphical manager interface</li>
+              <ul class="ml-5 mt-2 list-[circle] space-y-1 text-sm leading-relaxed text-slate-300">
+                <li>Use app buttons or existing keyboard shortcuts for the same manager operations
+                </li>
+                <li>Manage vocabularies, contexts, favorites, building, and compilation without navigating the terminal
+                </li>
+              </ul>
+            <li>Custom alias management
+            </li>
+            <li>Manual .mup editing
+            </li>
+            <li>Alias and snippet composition
+              <ul class="ml-5 mt-2 list-[circle] space-y-1 text-sm leading-relaxed text-slate-300">
+                <li>Type alias calls and snippet references directly into the working document
+                </li>
+              </ul>
+            </li>
+            <li>Default context configuration
+            </li>
+            <li>Personal favorites
+            </li>
+            <li>Single-document HTML compilation
+            </li>
+          </ul>
+          <p class="mt-5 border-t border-slate-600 pt-4 text-sm leading-relaxed text-slate-300">
+            <strong class="font-semibold text-white">Self-hosted access</strong>
+            <br>
+            Runs locally without subscription verification. Updates are optional; installed features remain available while the software and dependencies remain compatible.
+          </p>
+        </article>
+        <article class="flex flex-col rounded-2xl border border-slate-700 bg-slate-800/80 p-6 shadow-lg">
+          <h2 class="text-xl font-semibold">NMM Professional</h2>
+          <div class="mt-4 mb-1 text-4xl font-bold tracking-tight">
+            $1.99
+            <small class="ml-1 text-sm font-normal text-slate-300">/month</small>
+          </div>
+          <p class="mb-3 text-sm text-slate-300">Everything in Free, plus</p>
+          <p class="mb-4 text-sm leading-relaxed text-slate-100 md:min-h-[4rem]">An optional installed extension that adds Scoresheet and advanced composition workflows.</p>
+          <ul class="ml-5 flex-1 list-disc space-y-3 text-sm leading-relaxed marker:text-blue-300"><li>Optional Professional extension</li>
+              <ul class="ml-5 mt-2 list-[circle] space-y-1 text-sm leading-relaxed text-slate-300">
+                <li>Installed separately after subscription activation
+                </li>
+                <li>Adds capabilities to the Free application rather than replacing its existing functions
+                </li>
+              </ul>
+            <li>Scoresheet .mup editor
+              <ul class="ml-5 mt-2 list-[circle] space-y-1 text-sm leading-relaxed text-slate-300">
+                <li>Open .mup files from their respective manager submenus
+                </li>
+                <li>Edit and save documents in a separate editor window while keeping the manager available
+                </li>
+                <li>Insert aliases and snippets in real time from manager menus
+                </li>
+                <li>Choose automatic alias closing or leave the alias open
+                </li>
+              </ul>
+            </li>
+            <li>Alternative context selection
+              <ul class="ml-5 mt-2 list-[circle] space-y-1 text-sm leading-relaxed text-slate-300">
+                <li>Switch between saved context configurations
+                </li>
+              </ul>
+            </li>
+            <li>Multi-file and batch compilation
+              <ul class="ml-5 mt-2 list-[circle] space-y-1 text-sm leading-relaxed text-slate-300">
+                <li>Choose vocabulary and context combinations for compilation
+                </li>
+              </ul>
+            </li>
+          </ul>
+          <p class="mt-5 border-t border-slate-600 pt-4 text-sm leading-relaxed text-slate-300">
+            <strong class="font-semibold text-white">Self-hosted access</strong>
+            <br>
+            Runs locally with a valid Professional subscription. No mandatory software upgrades to retain installed features, subject to licensing and runtime compatibility.
+          </p>
+        </article>
+        <article class="flex flex-col rounded-2xl border border-slate-700 bg-slate-800/80 p-6 shadow-lg">
+          <h2 class="text-xl font-semibold">NMM Team</h2>
+          <div class="mt-4 mb-1 text-4xl font-bold tracking-tight">
+            $4.99
+            <small class="ml-1 text-sm font-normal text-slate-300">/month</small>
+          </div>
+          <p class="mb-3 text-sm text-slate-300">Everything in Professional, plus</p>
+          <p class="mb-4 text-sm leading-relaxed text-slate-100 md:min-h-[4rem]">An additional team extension for shared standards and project submission validation.</p>
+          <ul class="ml-5 flex-1 list-disc space-y-3 text-sm leading-relaxed marker:text-blue-300"><li>Optional Team extension</li>
+              <ul class="ml-5 mt-2 list-[circle] space-y-1 text-sm leading-relaxed text-slate-300">
+                <li>Adds collaboration and validation tools to Professional
+                </li>
+              </ul>
+            <li>Shared team subscription
+              <ul class="ml-5 mt-2 list-[circle] space-y-1 text-sm leading-relaxed text-slate-300">
+                <li>Professional features available to team members
+                </li>
+              </ul>
+            </li>
+            <li>Team vocabulary and context management
+              <ul class="ml-5 mt-2 list-[circle] space-y-1 text-sm leading-relaxed text-slate-300">
+                <li>Configure manager feature restrictions
+                </li>
+                <li>Keep individual favorites and snippets customizable
+                </li>
+              </ul>
+            </li>
+            <li>Signed project fingerprints
+              <ul class="ml-5 mt-2 list-[circle] space-y-1 text-sm leading-relaxed text-slate-300">
+                <li>Select files for SHA-256 checksum validation
+                </li>
+              </ul>
+            </li>
+            <li>Submission validation
+              <ul class="ml-5 mt-2 list-[circle] space-y-1 text-sm leading-relaxed text-slate-300">
+                <li>Check submissions against approved fingerprints
+                </li>
+                <li>Generate numbered FLAG reports for mismatches
+                </li>
+              </ul>
+            </li>
+          </ul>
+          <p class="mt-5 border-t border-slate-600 pt-4 text-sm leading-relaxed text-slate-300">
+            <strong class="font-semibold text-white">Self-hosted access</strong>
+            <br>
+            Team tools and project resources run locally. Installed features remain usable with valid team authorization and compatible dependencies, without mandatory upgrades.
+          </p>
+        </article>
+      </section>
+      <section class="mt-8 rounded-2xl border border-slate-700 bg-slate-900/60 p-6">
+        <h2 class="text-xl font-semibold">Self-hosted by design. Updates by choice.</h2>
+        <p class="my-2 leading-relaxed text-slate-300">NMM keeps your markup files, vocabularies, contexts, snippets, and compiled output under your control. You can continue using an installed version without upgrading simply because a newer version exists.</p>
+        <p class="my-2 leading-relaxed text-slate-300">Free functionality does not require a subscription service. Professional and Team features require valid subscription authorization, but do not inherently require the latest NMM release.</p>
+        <p class="my-2 leading-relaxed text-slate-300">The Free v2.0 app keeps the existing NMM operations available through its UI and keyboard shortcuts. Professional and Team are separately installed additions; activating a subscription does not remove or replace Free functionality.</p>
+      </section>
+      <p class="mt-5 text-xs leading-relaxed text-slate-400">Proposed v2.0 architecture, features, and pricing; paid extensions and licensing are not yet implemented. Exact installation, offline authorization, and compatibility behavior depend on the final build.</p>
+    </main>
+  </body>
+</html>

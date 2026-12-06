@@ -1,0 +1,109 @@
+NEOLOGIC MARKUP MANAGER (NMM)
+TECHNICAL REFERENCE
+===================
+
+Release documentation draft: v1.5 review
+From Imagination To Implementation.
+
+01. COMPILATION MODEL
+---------------------
+NMM compiles .mup input into HTML using a generated alias registry.
+Its editable vocabulary and context sources are separate from generated
+configuration files.
+
+    aliases.mup + context.mup
+               |
+         Build / validate
+               |
+    src/conf/*.json
+               |
+       .mup composition
+               |
+           Compiler
+               |
+             HTML
+
+02. FILE TYPES
+--------------
+.mup    Editable NMM compositions, vocabularies, and context definitions
+.json   Generated registries used by the compiler
+.html   Compiled output
+.txt    Documentation and other plain-text references
+
+03. ALIAS DEFINITIONS
+---------------------
+An alias maps a chosen name to an HTML element and optional classes,
+attributes, or parameters. The active vocabulary is stored in aliases.mup.
+The build process validates definitions and writes aliases.json.
+
+Invocation:
+
+    <AliasName>Inner content</>
+
+The alias must exist in the generated registry. The generic </> closes
+the current alias invocation. Ordinary HTML may coexist with aliases.
+
+04. PARAMETERS AND ATTRIBUTES
+-----------------------------
+The compiler reads configured alias parameters and attributes when
+expanding an invocation. Their exact accepted syntax depends on the
+v1.5 parser and vocabulary configuration.
+
+For accurate examples, use definitions supplied with the final v1.5
+release rather than assuming arbitrary parameter names are supported.
+
+05. SNIPPET EXPANSION
+---------------------
+The reviewed compiler loads snippets from favorites/verse.mup.
+A snippet is invoked as:
+
+    [[SnippetName]]
+
+Snippets expand before alias compilation. Unknown names and recursive snippet references produce errors in the reviewed implementation.
+
+06. CONTEXT RULES
+-----------------
+context.mup defines editable context rules. Build/validate generates
+src/conf/context.json. Context instructions prefixed by a backtick (`) are forwarded to
+receiving elements and nested aliases, not invoked as contexts. Each
+element resolves the instruction by its matching active context rule.
+Contexts can modify how classes are applied during
+compilation. The active rules determine the resulting behavior.
+
+The manager currently exposes archived-context selection, but swapping
+active contexts is NOT a supported v1.5 feature. Selection controls may
+change during final v1.5
+adjustments; document final menu behavior after verification.
+
+07. BUILD AND COMPILE
+---------------------
+Reviewed development commands, from the project root:
+
+    node src/build.js
+    node compile/compiler.js compile/input/compiletohtml.mup -o compile/output/composition.html
+
+Build after changing vocabulary or context sources. Compilation uses
+the generated registries, not unsaved editor contents.
+
+08. HTML OUTPUT
+---------------
+The compiler emits HTML based on the source, alias definitions, and
+context rules. Generated HTML must be tested for validity and browser
+behavior. Do not assume a successful compile guarantees a correct page.
+
+09. ERROR CONDITIONS
+--------------------
+The reviewed compiler detects conditions including missing registries,
+unknown snippet names, recursive snippet expansion, and recursive
+structural alias references. Other validation depends on the build and
+compiler version.
+
+10. RELEASE STATUS
+------------------
+This document reflects inspected development materials, including the
+v1.3.2 manager/compiler package, and is a draft for v1.5. It does not
+certify that every described behavior is present in the final v1.5 build.
+Verify commands, parameter syntax, and context behavior against the
+final package before replacing website placeholders.
+
+END OF TECHNICAL REFERENCE

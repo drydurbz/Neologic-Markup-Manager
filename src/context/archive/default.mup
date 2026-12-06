@@ -1,0 +1,52 @@
+# Contextual class rules. Each section is a modifier name; each key is an HTML tag.
+# * is the fallback for tags not explicitly listed.
+# `fancyloud on an alias class applies the appropriate value for its HTML tag.
+# The modifier name passes into nested aliases until that alias closes.
+
+[c]
+div.flex = items-center justify-center
+div.grid = place-items-center
+div = text-center
+p = text-center
+h1 = text-center
+h2 = text-center
+button = text-center
+
+[sml]
+small = text-sm
+p = text-sm
+div = p-2
+button = px-2 py-1
+
+[fancyloud]
+div = bg-purple-600 text-white
+p = text-xl font-bold
+button = bg-pink-500 uppercase
+
+# Optional size contexts: edit the class values here, not in compiler.js.
+[sm]
+* = text-sm
+
+[md]
+* = text-base
+
+[lg]
+* = text-lg
+
+[xl]
+* = text-xl
+
+[l]
+p = text-left
+h1 = text-left
+h2 = text-left
+h3 = text-left
+
+[r]
+p = text-right
+h1 = text-right
+h2 = text-right
+h3 = text-right
+
+[sb]
+div.flex = justify-between

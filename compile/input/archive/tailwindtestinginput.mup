@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<GPTHtml>
+  <GPTHead>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width,initial-scale=1" name="viewport"/>
+    <GPTTitle t="NMM — Plans & Pricing"></>
+    [[GPT-STYLE-tw]]
+  </>
+  <GPTBody>
+    <GPTMain>
+      <GPTPEyebrow t="NMM v2.0 — Plans & Pricing"></>
+      <GPTH1 t="Your ideas, composed into reality."></>
+      <GPTPSubtitle t="Build with your own vocabulary. Spend less time repeating code and more time creating."></>
+      <GPTSectionPlans>
+        <GPTArticlePlan>
+          <GPTH2 t="NMM Free"></>
+          <GPTDivPrice t="$0"></>
+          <GPTPTier t="Free forever"></>
+          <GPTPDescription t="The complete original NMM workflow, now accessible through a graphical manager."></>
+          <GPTList>
+            <GPTItem t="Graphical manager interface">
+              <GPTListSubfeatures>
+                <GPTItem t="Use app buttons or existing keyboard shortcuts for the same manager operations">
+                </>
+                <GPTItem t="Manage vocabularies, contexts, favorites, building, and compilation without navigating the terminal">
+                </>
+              </>
+            </>
+            <GPTItem t="Custom alias management">
+            </>
+            <GPTItem t="Manual .mup editing">
+            </>
+            <GPTItem t="Alias and snippet composition">
+              <GPTListSubfeatures>
+                <GPTItem t="Type alias calls and snippet references directly into the working document">
+                </>
+              </>
+            </>
+            <GPTItem t="Default context configuration">
+            </>
+            <GPTItem t="Personal favorites">
+            </>
+            <GPTItem t="Single-document HTML compilation">
+            </>
+          </>
+          <GPTPHosting>
+            <GPTStrong t="Self-hosted access"></>
+            <GPTBr>
+            Runs locally without subscription verification. Updates are optional; installed features remain available while the software and dependencies remain compatible.
+          </>
+        </>
+        <GPTArticlePlan>
+          <GPTH2 t="NMM Professional"></>
+          <GPTDivPrice>
+            $1.99
+            <GPTSmall t="/month"></>
+          </>
+          <GPTPTier t="Everything in Free, plus"></>
+          <GPTPDescription t="An optional installed extension that adds Scoresheet and advanced composition workflows."></>
+          <GPTList>
+            <GPTItem t="Optional Professional extension">
+              <GPTListSubfeatures>
+                <GPTItem t="Installed separately after subscription activation">
+                </>
+                <GPTItem t="Adds capabilities to the Free application rather than replacing its existing functions">
+                </>
+              </>
+            </>
+            <GPTItem t="Scoresheet .mup editor">
+              <GPTListSubfeatures>
+                <GPTItem t="Open .mup files from their respective manager submenus">
+                </>
+                <GPTItem t="Edit and save documents in a separate editor window while keeping the manager available">
+                </>
+                <GPTItem t="Insert aliases and snippets in real time from manager menus">
+                </>
+                <GPTItem t="Choose automatic alias closing or leave the alias open">
+                </>
+              </>
+            </>
+            <GPTItem t="Alternative context selection">
+              <GPTListSubfeatures>
+                <GPTItem t="Switch between saved context configurations">
+                </>
+              </>
+            </>
+            <GPTItem t="Multi-file and batch compilation">
+              <GPTListSubfeatures>
+                <GPTItem t="Choose vocabulary and context combinations for compilation">
+                </>
+              </>
+            </>
+          </>
+          <GPTPHosting>
+            <GPTStrong t="Self-hosted access"></>
+            <GPTBr>
+            Runs locally with a valid Professional subscription. No mandatory software upgrades to retain installed features, subject to licensing and runtime compatibility.
+          </>
+        </>
+        <GPTArticlePlan>
+          <GPTH2 t="NMM Team"></>
+          <GPTDivPrice>
+            $4.99
+            <GPTSmall t="/month"></>
+          </>
+          <GPTPTier t="Everything in Professional, plus"></>
+          <GPTPDescription t="An additional team extension for shared standards and project submission validation."></>
+          <GPTList>
+            <GPTItem t="Optional Team extension">
+              <GPTListSubfeatures>
+                <GPTItem t="Adds collaboration and validation tools to Professional">
+                </>
+              </>
+            </>
+            <GPTItem t="Shared team subscription">
+              <GPTListSubfeatures>
+                <GPTItem t="Professional features available to team members">
+                </>
+              </>
+            </>
+            <GPTItem t="Team vocabulary and context management">
+              <GPTListSubfeatures>
+                <GPTItem t="Configure manager feature restrictions">
+                </>
+                <GPTItem t="Keep individual favorites and snippets customizable">
+                </>
+              </>
+            </>
+            <GPTItem t="Signed project fingerprints">
+              <GPTListSubfeatures>
+                <GPTItem t="Select files for SHA-256 checksum validation">
+                </>
+              </>
+            </>
+            <GPTItem t="Submission validation">
+              <GPTListSubfeatures>
+                <GPTItem t="Check submissions against approved fingerprints">
+                </>
+                <GPTItem t="Generate numbered FLAG reports for mismatches">
+                </>
+              </>
+            </>
+          </>
+          <GPTPHosting>
+            <GPTStrong t="Self-hosted access"></>
+            <GPTBr>
+            Team tools and project resources run locally. Installed features remain usable with valid team authorization and compatible dependencies, without mandatory upgrades.
+          </>
+        </>
+      </>
+      <GPTSectionCommitment>
+        <GPTH2 t="Self-hosted by design. Updates by choice."></>
+        <GPTP t="NMM keeps your markup files, vocabularies, contexts, snippets, and compiled output under your control. You can continue using an installed version without upgrading simply because a newer version exists."></>
+        <GPTP t="Free functionality does not require a subscription service. Professional and Team features require valid subscription authorization, but do not inherently require the latest NMM release."></>
+        <GPTP t="The Free v2.0 app keeps the existing NMM operations available through its UI and keyboard shortcuts. Professional and Team are separately installed additions; activating a subscription does not remove or replace Free functionality."></>
+      </>
+      <GPTPNote t="Proposed v2.0 architecture, features, and pricing; paid extensions and licensing are not yet implemented. Exact installation, offline authorization, and compatibility behavior depend on the final build."></>
+    </>
+  </>
+</>

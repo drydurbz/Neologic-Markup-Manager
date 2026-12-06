@@ -1,0 +1,385 @@
+{
+  "Html-en": {
+    "attributes": {
+      "lang": "en"
+    },
+    "parameters": {},
+    "tag": "html",
+    "category": "declaration",
+    "class": ""
+  },
+  "Hd": {
+    "attributes": {},
+    "parameters": {
+      "text": "<Ttl t=\"{t}\"></>"
+    },
+    "tag": "head",
+    "category": "declaration",
+    "class": ""
+  },
+  "Meta-utf8": {
+    "attributes": {
+      "charset": "UTF-8"
+    },
+    "parameters": {},
+    "tag": "meta",
+    "category": "declaration",
+    "class": ""
+  },
+  "Meta-view": {
+    "attributes": {
+      "content": "width=device-width, initial-scale=1",
+      "name": "viewport"
+    },
+    "parameters": {},
+    "tag": "meta",
+    "category": "declaration",
+    "class": ""
+  },
+  "Ttl": {
+    "attributes": {},
+    "parameters": {
+      "text": "{t}"
+    },
+    "tag": "title",
+    "category": "declaration",
+    "class": "{css}"
+  },
+  "Bd": {
+    "attributes": {},
+    "parameters": {},
+    "tag": "body",
+    "category": "declaration",
+    "class": "{css}"
+  },
+  "Mn": {
+    "attributes": {},
+    "parameters": {},
+    "tag": "main",
+    "category": "declaration",
+    "class": "{css}"
+  },
+  "P-brow": {
+    "attributes": {},
+    "parameters": {
+      "text": "{t}"
+    },
+    "tag": "p",
+    "category": "GPTStyle",
+    "class": "eyebrow {css}"
+  },
+  "H1": {
+    "attributes": {},
+    "parameters": {
+      "text": "{t}"
+    },
+    "tag": "h1",
+    "category": "inline",
+    "class": "{css}"
+  },
+  "P-sub": {
+    "attributes": {},
+    "parameters": {
+      "text": "{t}"
+    },
+    "tag": "p",
+    "category": "GPTStyle",
+    "class": "subtitle {css}"
+  },
+  "Sec-plans": {
+    "attributes": {
+      "aria-label": "Subscription plans"
+    },
+    "parameters": {},
+    "tag": "section",
+    "category": "GPTStyle",
+    "class": "plans {css}"
+  },
+  "Art-plan": {
+    "attributes": {},
+    "parameters": {},
+    "tag": "article",
+    "category": "GPTStyle",
+    "class": "plan {css}"
+  },
+  "H2": {
+    "attributes": {},
+    "parameters": {
+      "text": "{t}"
+    },
+    "tag": "h2",
+    "category": "inline",
+    "class": "{css}"
+  },
+  "Div-price": {
+    "attributes": {},
+    "parameters": {
+      "text": "{t}"
+    },
+    "tag": "div",
+    "category": "GPTStyle",
+    "class": "price {css}"
+  },
+  "P-tier": {
+    "attributes": {},
+    "parameters": {
+      "text": "{t}"
+    },
+    "tag": "p",
+    "category": "GPTStyle",
+    "class": "tier {css}"
+  },
+  "P-desc": {
+    "attributes": {},
+    "parameters": {
+      "text": "{t}"
+    },
+    "tag": "p",
+    "category": "GPTStyle",
+    "class": "description {css}"
+  },
+  "Ul": {
+    "attributes": {},
+    "parameters": {},
+    "tag": "ul",
+    "category": "list",
+    "class": "{css}"
+  },
+  "Ul-i": {
+    "attributes": {},
+    "parameters": {
+      "text": "<Li t=\"{t}\"></>"
+    },
+    "tag": "ul",
+    "category": "list-item",
+    "class": "{css}"
+  },
+  "Li": {
+    "attributes": {},
+    "parameters": {
+      "text": "{t}"
+    },
+    "tag": "li",
+    "category": "list",
+    "class": "{css}"
+  },
+  "Ul-sub": {
+    "attributes": {},
+    "parameters": {},
+    "tag": "ul",
+    "category": "gptstyle",
+    "class": "subfeatures {css}"
+  },
+  "P-host": {
+    "attributes": {},
+    "parameters": {
+      "text": "{t}"
+    },
+    "tag": "p",
+    "category": "gptstyle",
+    "class": "hosting {css}"
+  },
+  "Key": {
+    "attributes": {},
+    "parameters": {
+      "text": "{t}"
+    },
+    "tag": "strong",
+    "category": "semantic",
+    "class": "{css}"
+  },
+  "Br": {
+    "attributes": {},
+    "parameters": {},
+    "tag": "br",
+    "category": "block",
+    "class": ""
+  },
+  "Sm": {
+    "attributes": {},
+    "parameters": {
+      "text": "{t}"
+    },
+    "tag": "small",
+    "category": "semantic",
+    "class": "{css}"
+  },
+  "Sec-cmit": {
+    "attributes": {},
+    "parameters": {},
+    "tag": "section",
+    "category": "gptstyle",
+    "class": "commitment {css}"
+  },
+  "P": {
+    "attributes": {},
+    "parameters": {
+      "text": "{t}"
+    },
+    "tag": "p",
+    "category": "inline",
+    "class": "{css}"
+  },
+  "P-nt": {
+    "attributes": {},
+    "parameters": {
+      "text": "{t}"
+    },
+    "tag": "p",
+    "category": "gptstyle",
+    "class": "note {css}"
+  },
+  "ComHd": {
+    "attributes": {},
+    "parameters": {
+      "text": "{t}"
+    },
+    "tag": "h2",
+    "category": "GPTStyle",
+    "class": "{css}"
+  },
+  "Dcol": {
+    "attributes": {},
+    "parameters": {},
+    "tag": "div",
+    "category": "GPTStyle",
+    "class": "flex flex-col {css}"
+  },
+  "Dcol1": {
+    "attributes": {},
+    "parameters": {},
+    "tag": "div",
+    "category": "GPTStyle",
+    "class": "flex flex-col flex-1 {css}"
+  },
+  "Drow": {
+    "attributes": {},
+    "parameters": {},
+    "tag": "div",
+    "category": "GPTStyle",
+    "class": "flex flex-row {css}"
+  },
+  "Sum": {
+    "attributes": {
+      "role": "region",
+      "aria-labelledby": "pricing-title"
+    },
+    "parameters": {},
+    "tag": "div",
+    "category": "GPTStyle",
+    "class": "pricing-widget {css}"
+  },
+  "SumEy": {
+    "attributes": {},
+    "parameters": {
+      "text": "{t}"
+    },
+    "tag": "p",
+    "category": "GPTStyle",
+    "class": "eyebrow {css}"
+  },
+  "SumHd": {
+    "attributes": {
+      "id": "pricing-title"
+    },
+    "parameters": {
+      "text": "{t}"
+    },
+    "tag": "h2",
+    "category": "GPTStyle",
+    "class": "{css}"
+  },
+  "SumSub": {
+    "attributes": {},
+    "parameters": {
+      "text": "{t}"
+    },
+    "tag": "p",
+    "category": "GPTStyle",
+    "class": "tagline {css}"
+  },
+  "SumGrid": {
+    "attributes": {},
+    "parameters": {},
+    "tag": "div",
+    "category": "GPTStyle",
+    "class": "tiers {css}"
+  },
+  "SumCard": {
+    "attributes": {},
+    "parameters": {},
+    "tag": "div",
+    "category": "GPTStyle",
+    "class": "tier {css}"
+  },
+  "SumTtl": {
+    "attributes": {},
+    "parameters": {
+      "text": "{t}"
+    },
+    "tag": "h3",
+    "category": "GPTStyle",
+    "class": "{css}"
+  },
+  "SumPrc": {
+    "attributes": {},
+    "parameters": {},
+    "tag": "div",
+    "category": "GPTStyle",
+    "class": "price {css}"
+  },
+  "SumSm": {
+    "attributes": {},
+    "parameters": {
+      "text": "{t}"
+    },
+    "tag": "small",
+    "category": "GPTStyle",
+    "class": "{css}"
+  },
+  "SumTxt": {
+    "attributes": {},
+    "parameters": {
+      "text": "{t}"
+    },
+    "tag": "p",
+    "category": "GPTStyle",
+    "class": "{css}"
+  },
+  "SumFoot": {
+    "attributes": {},
+    "parameters": {},
+    "tag": "div",
+    "category": "GPTStyle",
+    "class": "footer {css}"
+  },
+  "SumSpan": {
+    "attributes": {},
+    "parameters": {
+      "text": "{t}"
+    },
+    "tag": "span",
+    "category": "GPTStyle",
+    "class": "{css}"
+  },
+  "SumLink": {
+    "attributes": {
+      "href": "{href}"
+    },
+    "parameters": {
+      "text": "{t}"
+    },
+    "tag": "a",
+    "category": "GPTStyle",
+    "class": "{css}"
+  },
+  "SumNote": {
+    "attributes": {},
+    "parameters": {
+      "text": "{t}"
+    },
+    "tag": "p",
+    "category": "GPTStyle",
+    "class": "note {css}"
+  }
+}

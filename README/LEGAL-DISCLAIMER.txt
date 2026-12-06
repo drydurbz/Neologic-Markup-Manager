@@ -1,0 +1,81 @@
+NEOLOGIC MARKUP MANAGER (NMM)
+LEGAL DISCLAIMER
+==============================
+
+01. SOFTWARE PROVIDED AS-IS
+---------------------------
+Neologic Markup Manager (NMM) is provided on an "as-is" and "as-available"
+basis, without warranties of any kind, express or implied, to the extent
+permitted by applicable law. This includes, without limitation, warranties
+of merchantability, fitness for a particular purpose, and noninfringement.
+
+02. OUTPUT ACCURACY AND USER RESPONSIBILITY
+-------------------------------------------
+NMM aims to produce valid, predictable output from the vocabularies, contexts,
+snippets, parameters, and other code supplied to it. Output correctness depends
+on those inputs and on the compiler's behavior. NMM may produce incorrect,
+incomplete, unexpected, or unsuitable output, even when its inputs appear valid.
+
+Users are responsible for inspecting, validating, and testing generated files
+and their dependencies before publication, deployment, or use in production.
+NMM output should not be treated as automatically correct or deployment-ready.
+
+03. VALIDATION IS NOT A SECURITY GUARANTEE
+------------------------------------------
+NMM may provide syntax checks, validation, error reporting, hashes, or other
+verification aids. These features are intended to help users identify issues
+and compare files; they do not establish that a file, configuration, website,
+or deployment is secure, trustworthy, complete, or free from vulnerabilities.
+
+No claim is made that NMM implements a particular security standard, prevents
+malicious code, detects every defect, or protects against unauthorized access,
+data loss, or compromise. A checksum can help detect differences between files,
+but does not by itself establish the identity or trustworthiness of a source.
+
+Users remain responsible for appropriate security review, dependency review,
+access controls, backups, and testing suited to their intended use.
+
+04. USER-SUPPLIED AND THIRD-PARTY CONTENT
+-----------------------------------------
+Users control the vocabularies, contexts, snippets, markup, scripts, styles,
+and other content they supply or incorporate. NMM does not warrant the safety,
+legality, ownership, licensing, accuracy, or suitability of that content.
+
+Third-party packages, services, resources, and generated links are subject to
+their own terms, behavior, and availability. Compatibility with, or
+incorporation of support for, any third-party product, framework, tool,
+or service does not imply affiliation, endorsement, sponsorship, approval,
+or partnership with its owners or providers. Third-party names and marks
+remain the property of their respective owners. Users must verify that
+they have the necessary rights and permissions to use and distribute
+their materials.
+
+05. NO PROFESSIONAL OR COMPLIANCE CERTIFICATION
+-----------------------------------------------
+Using NMM does not certify compliance with accessibility, privacy, security,
+industry, legal, or other standards. Any applicable requirements must be
+assessed independently by the user or a qualified reviewer.
+
+06. LIMITATION OF LIABILITY
+---------------------------
+To the fullest extent permitted by applicable law, NMM's developers and
+contributors shall not be liable for indirect, incidental, special,
+consequential, exemplary, or punitive damages, or for loss of data, revenue,
+profits, business, or goodwill arising from use of or inability to use NMM,
+even if advised of the possibility of such damages.
+
+Any additional limits on liability, and any rights that cannot lawfully be
+excluded or restricted, are governed by applicable law and the terms under
+which NMM is distributed.
+
+07. CHANGES AND DISTRIBUTION TERMS
+----------------------------------
+NMM, its documentation, and its features may change. Descriptions of planned
+capabilities are not promises of future availability or performance. This
+disclaimer does not replace any applicable software license, contributor
+agreement, or separate written terms.
+
+Users should review the license and documentation accompanying the particular
+version they use.
+
+END OF DISCLAIMER

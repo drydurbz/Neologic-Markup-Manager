@@ -1,0 +1,102 @@
+NEOLOGIC MARKUP MANAGER (NMM)
+USER GUIDE — VERSION 1.5
+========================
+
+Release documentation draft: v1.5 review
+From Imagination To Implementation.
+
+01. PURPOSE
+-----------
+NMM converts editable .mup compositions into HTML using a user-defined
+vocabulary. Work locally, edit the vocabulary, and rebuild when definitions
+change. NMM does not replace standard HTML.
+
+02. REQUIREMENTS
+----------------
+- Node.js
+- An NMM release containing the manager, compiler, and configuration files
+- A text editor for .mup files
+
+03. PROJECT FILES
+-----------------
+aliases.mup                     Active vocabulary definitions
+context.mup                     Active context rules
+src/conf/aliases.json           Generated vocabulary registry
+src/conf/context.json           Generated context registry
+compile/input/compiletohtml.mup Default composition input
+compile/output/composition.html Default generated HTML
+favorites/pocket.mup            Saved alias favorites
+favorites/verse.mup             Reusable snippets
+
+04. START THE MANAGER
+---------------------
+From the NMM project directory, run the manager using Node.js. In the
+reviewed development build, the command is:
+
+    node NeologicMarkupManager.js
+
+
+
+Main menu in the reviewed build:
+    V  Vocabulary management
+    C  Context management
+    F  Favorites
+    B  Build / validate
+    P  Compile
+    H  Help
+    Q  Quit
+
+05. COMPOSE A PAGE
+------------------
+1. Open compile/input/compiletohtml.mup.
+2. Write HTML and/or defined NMM aliases.
+3. Save the file.
+4. Build if vocabulary or context definitions changed.
+5. Compile and inspect compile/output/composition.html.
+
+A defined alias is invoked with an opening alias and a generic closer:
+
+    <MyAlias>Content</>
+
+The output HTML tag and attributes depend on the active vocabulary.
+Alias names are user-defined; MyAlias is only an example.
+
+06. EDIT VOCABULARIES
+---------------------
+Use Vocabulary management or edit aliases.mup directly. Build/validate
+after changes so the compiler reads the updated generated registry.
+Saving a source file alone does not guarantee that its registry is current.
+
+07. REUSE SNIPPETS
+------------------
+Reusable snippets are stored in favorites/verse.mup. Insert a defined
+snippet into a composition using:
+
+    [[SnippetName]]
+
+Snippet content is inserted before alias compilation. The snippet name
+must match an existing definition.
+
+08. COMPILE AND REVIEW
+----------------------
+Select P in the manager, or use the compiler directly. In the reviewed
+build, a manual invocation is:
+
+    node compile/compiler.js compile/input/compiletohtml.mup -o compile/output/composition.html
+
+Review the resulting HTML in a browser. Verify structure, styling,
+links, and attributes before publishing.
+
+09. NOTES
+---------
+- Keep a backup of compositions before overwriting generated output.
+- Active vocabulary and context rules affect compilation results.
+- A backtick (`) forwards a context instruction to receiving elements
+  and nested aliases; it does not invoke or define a context.
+- Archived-context selection exists in the development manager, but
+  context swapping is not supported for v1.5.
+- Features listed in future release plans are not guaranteed in v1.5.
+- Exact menu labels and commands must be checked against the final
+  v1.5 package before publication.
+
+END OF USER GUIDE

@@ -1,0 +1,260 @@
+# NMM testing vocabulary — active aliases.mup naming is authoritative.
+# Original alias definitions preserved; only styling fields vary between CSS and Tailwind.
+# Additional summary aliases preserve their attributes and parameters.
+
+[Html-en]
+tag = html
+category = declaration
+attr.lang = en
+
+[Hd]
+tag = head
+category = declaration
+param.text = <Ttl t="{t}"></>
+
+[Meta-utf8]
+tag = meta
+category = declaration
+attr.charset = UTF-8
+
+[Meta-view]
+tag = meta
+category = declaration
+attr.content = width=device-width, initial-scale=1
+attr.name = viewport
+
+[Ttl]
+tag = title
+category = declaration
+class = {css}
+param.text = {t}
+
+[Bd]
+tag = body
+category = declaration
+class = {css}
+
+[Mn]
+tag = main
+category = declaration
+class = {css}
+
+[P-brow]
+tag = p
+category = GPTStyle
+class = eyebrow {css}
+param.text = {t}
+
+[H1]
+tag = h1
+category = inline
+class = {css}
+param.text = {t}
+
+[P-sub]
+tag = p
+category = GPTStyle
+class = subtitle {css}
+param.text = {t}
+
+[Sec-plans]
+tag = section
+category = GPTStyle
+class = plans {css}
+attr.aria-label = Subscription plans
+
+[Art-plan]
+tag = article
+category = GPTStyle
+class = plan {css}
+
+[H2]
+tag = h2
+category = inline
+class = {css}
+param.text = {t}
+
+[Div-price]
+tag = div
+category = GPTStyle
+class = price {css}
+param.text = {t}
+
+[P-tier]
+tag = p
+category = GPTStyle
+class = tier {css}
+param.text = {t}
+
+[P-desc]
+tag = p
+category = GPTStyle
+class = description {css}
+param.text = {t}
+
+[Ul]
+tag = ul
+category = list
+class = {css}
+
+[Ul-i]
+tag = ul
+category = list-item
+class = {css}
+param.text = <Li t="{t}"></>
+# <Ul-i t=""> needs to close first item before opening a second or closing <Ul>
+
+[Li]
+tag = li
+category = list
+class = {css}
+param.text = {t}
+
+[Ul-sub]
+tag = ul
+category = gptstyle
+class = subfeatures {css}
+
+[P-host]
+tag = p
+category = gptstyle
+class = hosting {css}
+param.text = {t}
+
+[Key]
+tag = strong
+category = semantic
+class = {css}
+param.text = {t}
+
+[Br]
+tag = br
+category = block
+class =
+
+[Sm]
+tag = small
+category = semantic
+class = {css}
+param.text = {t}
+
+[Sec-cmit]
+tag = section
+category = gptstyle
+class = commitment {css}
+
+[P]
+tag = p
+category = inline
+class = {css}
+param.text = {t}
+
+[P-nt]
+tag = p
+category = gptstyle
+class = note {css}
+param.text = {t}
+
+[ComHd]
+tag = h2
+category = GPTStyle
+class = {css}
+param.text = {t}
+
+[Dcol]
+tag = div
+category = GPTStyle
+class = flex flex-col {css}
+
+[Dcol1]
+tag = div
+category = GPTStyle
+class = flex flex-col flex-1 {css}
+
+[Drow]
+tag = div
+category = GPTStyle
+class = flex flex-row {css}
+
+[Sum]
+tag = div
+category = GPTStyle
+class = pricing-widget {css}
+attr.role = region
+attr.aria-labelledby = pricing-title
+
+[SumEy]
+tag = p
+category = GPTStyle
+class = eyebrow {css}
+param.text = {t}
+
+[SumHd]
+tag = h2
+category = GPTStyle
+class = {css}
+param.text = {t}
+attr.id = pricing-title
+
+[SumSub]
+tag = p
+category = GPTStyle
+class = tagline {css}
+param.text = {t}
+
+[SumGrid]
+tag = div
+category = GPTStyle
+class = tiers {css}
+
+[SumCard]
+tag = div
+category = GPTStyle
+class = tier {css}
+
+[SumTtl]
+tag = h3
+category = GPTStyle
+class = {css}
+param.text = {t}
+
+[SumPrc]
+tag = div
+category = GPTStyle
+class = price {css}
+
+[SumSm]
+tag = small
+category = GPTStyle
+class = {css}
+param.text = {t}
+
+[SumTxt]
+tag = p
+category = GPTStyle
+class = {css}
+param.text = {t}
+
+[SumFoot]
+tag = div
+category = GPTStyle
+class = footer {css}
+
+[SumSpan]
+tag = span
+category = GPTStyle
+class = {css}
+param.text = {t}
+
+[SumLink]
+tag = a
+category = GPTStyle
+class = {css}
+param.text = {t}
+attr.href = {href}
+
+[SumNote]
+tag = p
+category = GPTStyle
+class = note {css}
+param.text = {t}

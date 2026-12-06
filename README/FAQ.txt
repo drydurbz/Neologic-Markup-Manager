@@ -1,0 +1,96 @@
+NEOLOGIC MARKUP MANAGER (NMM)
+==============================
+FREQUENTLY ASKED QUESTIONS | v1.5
+
+This FAQ covers common composition, vocabulary, and compilation issues.
+Examples reflect reviewed development behavior; verify against the final
+v1.5 release.
+
+01. WHY DID MY EDITED ALIAS NOT CHANGE THE HTML OUTPUT?
+------------------------------------------------------
+The working vocabulary was not rebuilt before compiling. Saving
+aliases.mup does not automatically update src/conf/aliases.json.
+
+Solution: Run Build / validate (B), then compile again. If you selected
+another vocabulary, confirm that root aliases.mup is the active one.
+
+02. WHY IS MY PARAMETER CONTENT MISSING OR IN THE WRONG PLACE?
+-------------------------------------------------------------
+Parameter forwarding may be incorrect. An alias definition and its
+invocation must agree on how values are accepted and passed to nested
+aliases. Text intended as an alias may instead be treated as literal text.
+
+Solution: Check the alias's parameter configuration and forwarding
+syntax. Test a single parameter first, then add nested parameters.
+Use the final release examples for the supported syntax.
+
+03. WHY DOES A SNIPPET CALL INSIDE AN ALIAS NOT EXPAND?
+-----------------------------------------------------
+Snippet insertion is a separate pass performed on composition input
+before alias compilation. A [[SnippetName]] placed inside an alias
+configuration or parameter definition should not be assumed to expand.
+
+Solution: Put the snippet invocation directly in the .mup composition
+at the intended insertion point, then compile again.
+
+04. WHY DOES NMM SAY AN ALIAS IS UNKNOWN?
+---------------------------------------
+The alias may be absent from the active vocabulary or its generated
+registry, or its name may not match the invocation.
+
+Solution: Check aliases.mup, verify the name, rebuild, and recompile.
+
+05. WHY DID A CONTEXT CLASS NOT CHANGE AS EXPECTED?
+--------------------------------------------------
+A backtick (`) forwards a context instruction, rather than invoking
+a context. The context registry may be outdated, or the rule may not match the
+compiled element. Context rules can depend on the HTML tag or tag.class.
+
+Solution: Review root context.mup, check the applicable rule, rebuild
+src/conf/context.json, and compile again.
+
+06. WHY DOES [[SnippetName]] REPORT AN ERROR?
+--------------------------------------------
+The name may not exist in favorites/verse.mup, or snippet definitions
+may refer to each other recursively.
+
+Solution: Check the snippet name and remove circular references.
+
+07. WHY DOES THE GENERATED PAGE LOOK WRONG EVEN THOUGH IT COMPILED?
+-----------------------------------------------------------------
+Compilation produces HTML from the supplied composition, vocabulary,
+context, and inserted code. A successful compile does not guarantee
+valid markup, correct styling, or working links.
+
+Solution: Inspect composition.html, check the generated elements and
+attributes, and test the page in a browser before deployment.
+
+08. WHY DID MY PREVIOUS HTML OUTPUT DISAPPEAR?
+---------------------------------------------
+The default compilation target is compile/output/composition.html.
+Compiling again may replace the previous output after confirmation.
+
+Solution: Keep copies of outputs you want to retain in
+compile/output/archive/ before overwriting the default file.
+
+09. WHY DOES NMM REPORT A MISSING REGISTRY?
+-------------------------------------------
+The generated vocabulary or context registry may not exist yet.
+
+Solution: Run Build / validate before compiling, and check for any
+validation errors reported during the build.
+
+10. WHY IS MY NESTED ALIAS FAILING?
+---------------------------------
+The alias structure may contain a circular reference, or nested
+parameters may not be forwarded as intended.
+
+Solution: Check for aliases that expand into themselves, directly or
+indirectly. Reduce the composition to one nested alias and test it
+before restoring the full structure.
+
+FOR MORE DETAIL
+---------------
+See NMM User Guide v1.5 and NMM Technical Reference.
+
+END OF FAQ

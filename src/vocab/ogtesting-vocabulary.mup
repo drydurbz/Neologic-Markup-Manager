@@ -1,0 +1,163 @@
+# Complete alias registry. This file is the source of truth.
+# Fields: tag, class, category, attr.NAME, param.NAME
+
+[Bodycnt]
+tag = body
+class = content
+category = declaration
+attr.id = bodycontent
+
+[Bttn-b]
+tag = button
+class = button button1
+category = interactive
+attr.disabled = 
+attr.name = button name
+attr.tabindex = 1
+attr.type = button
+attr.value = text to display
+param.text = text to display
+
+[Bttn-r]
+tag = button
+class = button button2
+category = interactive
+attr.disabled = 
+attr.form = form1
+attr.name = reset button
+attr.tabindex = 3
+attr.type = reset
+attr.value = text to display
+param.text = text to display
+
+[Bttn-s]
+tag = button
+class = button button4
+category = interactive
+attr.disabled = 
+attr.form = form1
+attr.name = submission button
+attr.tabindex = 4
+attr.type = submit
+attr.value = text to display
+param.text = text to display
+
+[Crspt]
+tag = div
+class = cursor-pointer
+category = interactive
+attr.role = button
+attr.tabindex = 0
+
+[Dflcol]
+tag = div
+class = flex flex-col
+category = layout
+
+[Dflcol1]
+tag = div
+class = flex flex-col flex-1
+category = layout
+
+[Dflrow]
+tag = div
+class = flex flex-row
+category = layout
+
+[Dgrid]
+tag = div
+class = grid
+category = layout
+
+[Footnote]
+tag = footer
+class = footnote
+category = semantic
+attr.id = note1
+
+[Footpg]
+tag = footer
+class = contentinfo
+category = declaration
+attr.id = landmark1
+
+[H1]
+tag = h1
+class = heading-primary
+category = text
+param.text = text
+
+[H2]
+tag = h2
+class = heading-secondary
+category = text
+param.text = text
+
+[H3]
+tag = h3
+class = heading-tertiary
+category = text
+param.text = text
+
+[Headpg]
+tag = head
+class = pgheader
+category = declaration
+attr.id = pageid
+attr.title = page title
+
+[Headpgmeta]
+tag = head
+class = pgheader
+category = declaration
+attr.id = pageid
+param.text = <Meta-utf8> <Meta-view>
+
+[HTML-en]
+tag = html
+category = declaration
+attr.dir = ltr
+attr.lang = en
+
+[Meta-utf8]
+tag = meta
+category = declaration
+attr.charset = UTF-8
+
+[Meta-view]
+tag = meta
+category = declaration
+attr.content = width=device-width, initial-scale=1
+attr.name = viewport
+
+[Mflcol1]
+tag = main
+class = flex flex-col flex-1
+category = layout
+
+[P1]
+tag = p
+class = text-body
+category = text
+param.text = text
+
+[Sflcol1]
+tag = section
+class = section-container flex flex-col
+category = block
+attr.aria-label = Main content
+
+[Sidebar1]
+tag = aside
+class = sidebar sidebar1
+category = semantic
+attr.id = sidepanel1
+
+[Sp-bttn]
+tag = span
+class = button spanbutton1
+category = group inline
+attr.id = spanbutton
+attr.role = button
+attr.tabindex = 2
+attr.title = My Span Button

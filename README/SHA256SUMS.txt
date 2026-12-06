@@ -1,0 +1,46 @@
+# NEOLOGIC MARKUP MANAGER (NMM) — v1.5 BETA
+# MASTER SHA-256 CHECKSUMS
+# ===========================
+#
+# Generated from the contents of this release archive.
+# Paths are relative to the project root (the directory containing
+# NeologicMarkupManager.js). SHA-256 checks file integrity only; it does not
+# certify security, correctness, authenticity, or safe deployment.
+#
+# To verify from the project root on Linux/macOS:
+#     sha256sum -c README/SHA256SUMS.txt
+#
+# This list covers critical source, configuration, vocabulary, context,
+# test, and documentation files. It intentionally excludes generated HTML,
+# archived test compositions/outputs, and .keep placeholders.
+#
+# SHA-256 ENTRIES
+# --------------
+795bfe8abc6627337397e6915283addc58645b61c613933edacfbac0dd9bd701  NeologicMarkupManager.js
+b87435010fcfc1707c5be48f3dbd41d6aa85203480431e0b26c340c4118857ed  README.txt
+745734cef85d2c6e5f3697b90b3e91a7ec6f70c616a01b07f229351eb12432fc  README/FAQ.txt
+963c45aa037023dfab100db53e0288fdcf2a70a032da6167c5c3fcb7d347b7f6  README/LEGAL-DISCLAIMER.txt
+e84f243e32eca0e994ed6667f9204ff4017684d7862f26555f46c22a880056bc  README/NMM150-Technical-Reference.txt
+ad04a03843642ceb516fe3c7c1ae445ee9f31e6160dfd5c967d00adeb6728890  README/NMM150-User-Guide.txt
+4a42766bf0c2ca097977bb381e7b29e77933e5cfb59db4dff7240649b13ffb12  aliases.mup
+c1cb4fd3de7ceff6e069674d789ea327c77064a1900886e235bcbc0ede734743  compile/README.txt
+44f32b5c45f9c79f827c5f2bb5925a77c88a844c078ce51347493c1c9b6b89bc  compile/compiler.js
+cdd5fe7a918605e9af4550bc7c9583227e39621e9d00560d28764f461b232842  compile/input/compiletohtml.mup
+d9556a9a936706d75a5b931a0c83637864be4428e9a83f6d9aa88f45563f6746  context.mup
+6ce0ece37b7e25a8202b5dc39353623e66a63df988312d320c4d5f698924cca8  favorites/README.txt
+af3463187cd037d11bea9f59e447bd334c97cc6823825026a2724e4e32bdf66b  favorites/pocket.mup
+5cc475f82d35f268f35188aa645b9924c315155b965c2ac93300c241c404b257  favorites/verse.mup
+bf4421447a14ccdcb019cdf0d2340c978126ef3450c334f52cedf7dcd7e308b6  src/build.js
+6c40fd9952635477436e650005b8f82196398d2fb990a8bfeec8f502e59792ce  src/conf/README.txt
+bd32dbc941840d934ae9563546985e75d6eb25b200517da861445afa60ef2bfa  src/conf/alias-config.js
+d4b1ae917f37a729e49f5b1322ef3cc1d7095554275638dd9d776eea62a2c8c6  src/conf/aliases.json
+a62c8b56302aceeeb61586d4f0a6f25417622312e3e682bcaad467bd6b0956e7  src/conf/context-config.js
+5c7c4ecfd4f4f0995279ba6d30876d51b61e63361203d5d2d5727b99b25365f2  src/conf/context.json
+d6b9a10f59367b8c07bc109a5d8e7a06e7945abeba0c5101f6fda2dc6994488e  src/context/README.txt
+d9556a9a936706d75a5b931a0c83637864be4428e9a83f6d9aa88f45563f6746  src/context/archive/default.mup
+d81b2049163ed41d7354d270d27c5f12d40e51cbdf722d96ebdffc536f45a7b4  src/test/new-features.js
+bc064e4184662227e3afbd636ca0994806168d37029733d0aab45c18cc560281  src/test/smoketest.js
+09aacf4b2d655dc40fcf184381810b5a7d0c514bfc208f9d1b5ce3214f35b581  src/vocab/README.txt
+4a42766bf0c2ca097977bb381e7b29e77933e5cfb59db4dff7240649b13ffb12  src/vocab/css-testing-vocabulary.mup
+c0e3cb499c74d0ed40eb4ccacf0e95c6928c57f46ec054a30aec28b6d415aba1  src/vocab/ogtesting-vocabulary.mup
+c3c7e7d696f1e3bc6faff2a21f91c2453b3e3ebebdb36c7acf832463999b5592  src/vocab/tailwindtesting-vocabulary.mup

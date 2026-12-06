@@ -1,0 +1,260 @@
+# NMM testing vocabulary — active aliases.mup naming is authoritative.
+# Original alias definitions preserved; only styling fields vary between CSS and Tailwind.
+# Additional summary aliases preserve their attributes and parameters.
+
+[Html-en]
+tag = html
+category = declaration
+attr.lang = en
+
+[Hd]
+tag = head
+category = declaration
+param.text = <Ttl t="{t}"></>
+
+[Meta-utf8]
+tag = meta
+category = declaration
+attr.charset = UTF-8
+
+[Meta-view]
+tag = meta
+category = declaration
+attr.content = width=device-width, initial-scale=1
+attr.name = viewport
+
+[Ttl]
+tag = title
+category = declaration
+class = {tw}
+param.text = {t}
+
+[Bd]
+tag = body
+category = GPTStyle-tw
+class = min-h-screen bg-slate-950 text-slate-100 antialiased {tw}
+
+[Mn]
+tag = main
+category = GPTStyle-tw
+class = mx-auto max-w-6xl px-5 py-8 sm:px-8 sm:py-12 {tw}
+
+[P-brow]
+tag = p
+category = GPTStyle-tw
+class = mb-2 text-xs font-bold uppercase tracking-widest text-blue-300 {tw}
+param.text = {t}
+
+[H1]
+tag = h1
+category = GPTStyle-tw
+class = mb-2 text-3xl font-bold tracking-tight sm:text-4xl {tw}
+param.text = {t}
+
+[P-sub]
+tag = p
+category = GPTStyle-tw
+class = mb-8 text-slate-300 {tw}
+param.text = {t}
+
+[Sec-plans]
+tag = section
+category = GPTStyle-tw
+class = grid grid-cols-1 gap-4 md:grid-cols-3 {tw}
+attr.aria-label = Subscription plans
+
+[Art-plan]
+tag = article
+category = GPTStyle-tw
+class = flex flex-col rounded-2xl border border-slate-700 bg-slate-800/80 p-6 shadow-lg {tw}
+
+[H2]
+tag = h2
+category = GPTStyle-tw
+class = text-xl font-semibold {tw}
+param.text = {t}
+
+[Div-price]
+tag = div
+category = GPTStyle-tw
+class = mt-4 mb-1 text-4xl font-bold tracking-tight {tw}
+param.text = {t}
+
+[P-tier]
+tag = p
+category = GPTStyle-tw
+class = mb-3 text-sm text-slate-300 {tw}
+param.text = {t}
+
+[P-desc]
+tag = p
+category = GPTStyle-tw
+class = mb-4 text-sm leading-relaxed text-slate-100 md:min-h-[4rem] {tw}
+param.text = {t}
+
+[Ul]
+tag = ul
+category = list GPTStyle-tw
+class = ml-5 flex-1 list-disc space-y-3 text-sm leading-relaxed marker:text-blue-300 {tw}
+
+[Ul-i]
+tag = ul
+category = list-item GPTStyle-tw
+class = ml-5 flex-1 list-disc space-y-3 text-sm leading-relaxed marker:text-blue-300 {tw}
+param.text = <Li t="{t}"></>
+# <Ul-i t=""> needs to close first item before opening a second or closing <Ul>
+
+[Li]
+tag = li
+category = list
+class = {tw}
+param.text = {t}
+
+[Ul-sub]
+tag = ul
+category = GPTStyle-tw
+class = ml-5 mt-2 list-[circle] space-y-1 text-sm leading-relaxed text-slate-300 {tw}
+
+[P-host]
+tag = p
+category = GPTStyle-tw
+class = mt-5 border-t border-slate-600 pt-4 text-sm leading-relaxed text-slate-300 {tw}
+param.text = {t}
+
+[Key]
+tag = strong
+category = GPTStyle-tw
+class = font-semibold text-white {tw}
+param.text = {t}
+
+[Br]
+tag = br
+category = block
+class =
+
+[Sm]
+tag = small
+category = GPTStyle-tw
+class = ml-1 text-sm font-normal text-slate-300 {tw}
+param.text = {t}
+
+[Sec-cmit]
+tag = section
+category = GPTStyle-tw
+class = mt-8 rounded-2xl border border-slate-700 bg-slate-900/60 p-6 {tw}
+
+[P]
+tag = p
+category = GPTStyle-tw
+class = my-2 leading-relaxed text-slate-300 {tw}
+param.text = {t}
+
+[P-nt]
+tag = p
+category = GPTStyle-tw
+class = mt-5 text-xs leading-relaxed text-slate-400 {tw}
+param.text = {t}
+
+[ComHd]
+tag = h2
+category = GPTStyle-tw
+class = mb-3 text-xl font-semibold text-white {tw}
+param.text = {t}
+
+[Dcol]
+tag = div
+category = GPTStyle-tw
+class = flex flex-col {tw}
+
+[Dcol1]
+tag = div
+category = GPTStyle-tw
+class = flex flex-col flex-1 {tw}
+
+[Drow]
+tag = div
+category = GPTStyle-tw
+class = flex flex-row {tw}
+
+[Sum]
+tag = div
+category = GPTStyle-tw
+class = mx-auto w-full max-w-3xl rounded-2xl border border-slate-700 bg-slate-800 p-5 text-slate-100 shadow-lg sm:p-6 {tw}
+attr.role = region
+attr.aria-labelledby = pricing-title
+
+[SumEy]
+tag = p
+category = GPTStyle-tw
+class = mb-2 text-xs font-bold uppercase tracking-widest text-blue-300 {tw}
+param.text = {t}
+
+[SumHd]
+tag = h2
+category = GPTStyle-tw
+class = mb-2 text-xl font-bold tracking-tight text-white {tw}
+param.text = {t}
+attr.id = pricing-title
+
+[SumSub]
+tag = p
+category = GPTStyle-tw
+class = mb-5 text-sm leading-relaxed text-slate-300 {tw}
+param.text = {t}
+
+[SumGrid]
+tag = div
+category = GPTStyle-tw
+class = grid grid-cols-1 gap-3 sm:grid-cols-3 {tw}
+
+[SumCard]
+tag = div
+category = GPTStyle-tw
+class = rounded-xl border border-slate-600 bg-slate-900/60 p-4 {tw}
+
+[SumTtl]
+tag = h3
+category = GPTStyle-tw
+class = mb-2 text-base font-semibold text-white {tw}
+param.text = {t}
+
+[SumPrc]
+tag = div
+category = GPTStyle-tw
+class = mb-2 text-2xl font-bold text-white {tw}
+
+[SumSm]
+tag = small
+category = GPTStyle-tw
+class = ml-1 text-xs font-normal text-slate-400 {tw}
+param.text = {t}
+
+[SumTxt]
+tag = p
+category = GPTStyle-tw
+class = text-sm leading-relaxed text-slate-300 {tw}
+param.text = {t}
+
+[SumFoot]
+tag = div
+category = GPTStyle-tw
+class = mt-5 flex flex-wrap items-center justify-between gap-3 {tw}
+
+[SumSpan]
+tag = span
+category = GPTStyle-tw
+class = text-xs text-slate-400 {tw}
+param.text = {t}
+
+[SumLink]
+tag = a
+category = GPTStyle-tw
+class = text-xs font-semibold text-blue-300 underline underline-offset-4 {tw}
+param.text = {t}
+attr.href = {href}
+
+[SumNote]
+tag = p
+category = GPTStyle-tw
+class = mt-3 text-xs leading-relaxed text-slate-400 {tw}
+param.text = {t}
